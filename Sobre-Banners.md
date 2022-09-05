@@ -1,30 +1,8 @@
-<img src="https://www.groovinads.com/img/logo-groovinads.png" alt="Groovinads" class="img-responsive" style="height:33px;">
+<img src="https://www.groovinads.com/img/logo-groovinads.png" alt="Groovinads" style="height:33px;">
 
 # Todo sobre Banners
 
 <sub>Última fecha de actualización de este documento: 16/08/2022</sub>
-
-Index:
-
-- [Panel Banner > DCO](https://github.com/ErikaGroovinAds/Welcome-Groover/blob/main/Panel/Banners.md#panel-banner--dco)<br>
-  - [¿Cómo crear un nuevo banner?](https://github.com/ErikaGroovinAds/Welcome-Groover/blob/main/Panel/Banners.md#c%C3%B3mo-crear-un-nuevo-banner)<br>
-  - [¿Cómo configurar la estética de un banner? ](https://github.com/ErikaGroovinAds/Welcome-Groover/blob/main/Panel/Banners.md#c%C3%B3mo-configurar-la-est%C3%A9tica-de-un-banner)<br>
-  - [¿Cómo crear un nuevo templete o plantilla? ](https://github.com/ErikaGroovinAds/Welcome-Groover/blob/main/Panel/Banners.md#c%C3%B3mo-crear-un-nuevo-templete-o-plantilla)<br>
-  - [¿Cómo guardar un templete o plantilla? ](https://github.com/ErikaGroovinAds/Welcome-Groover/blob/main/Panel/Banners.md#c%C3%B3mo-guardar-un-templete-o-plantilla)<br>
-  - [¿Cómo crear y configurar una paleta de colores? ](https://github.com/ErikaGroovinAds/Welcome-Groover/blob/main/Panel/Banners.md#c%C3%B3mo-crear-y-configurar-una-paleta-de-colores)<br>
-  - [¿Cómo cargar un nuevo Logo?](https://github.com/ErikaGroovinAds/Welcome-Groover/blob/main/Panel/Banners.md#c%C3%B3mo-cargar-un-nuevo-logo)<br>
-  - [¿Cómo cargar una nueva imagen de fondo?](https://github.com/ErikaGroovinAds/Welcome-Groover/blob/main/Panel/Banners.md#c%C3%B3mo-cargar-una-nueva-imagen-de-fondo)<br>
-  - [¿Cuáles son las posibles posiciones del header? ](https://github.com/ErikaGroovinAds/Welcome-Groover/blob/main/Panel/Banners.md#cu%C3%A1les-son-las-posibles-posiciones-del-header)<br>
-  - [¿Cómo usar una tipografia de Google Fonts?](https://github.com/ErikaGroovinAds/Welcome-Groover/blob/main/Panel/Banners.md#c%C3%B3mo-usar-una-tipograf%C3%ADa-de-google-fonts)
-  - [¿Cómo incluir un mapa de Google Maps en un banner?](https://github.com/ErikaGroovinAds/Welcome-Groover/blob/main/Panel/Banners.md#c%C3%B3mo-incluir-un-mapa-de-google-maps-en-un-banner)
-  - [¿Cómo incluir un video en un banner?](https://github.com/ErikaGroovinAds/Welcome-Groover/blob/main/Panel/Banners.md#c%C3%B3mo-incluir-un-video-en-un-banner)<br>
-  - [¿Cómo duplicar un banner? ](https://github.com/ErikaGroovinAds/Welcome-Groover/blob/main/Panel/Banners.md#c%C3%B3mo-duplicar-un-banner)<br>
-  - [Mis productos se ven mal ¿Qué puede estar pasando? ](https://github.com/ErikaGroovinAds/Welcome-Groover/blob/main/Panel/Banners.md#mis-productos-se-ven-mal-qu%C3%A9-puede-estar-pasando)<br>
-  - [Mi banner se ve mal ¿Qué puede estar pasando? ](https://github.com/ErikaGroovinAds/Welcome-Groover/blob/main/Panel/Banners.md#mi-banner-se-ve-mal-qu%C3%A9-puede-estar-pasando)<br>
-  - [¿Qué información necesitamos al crear un nuevo banner? ](https://github.com/ErikaGroovinAds/Welcome-Groover/blob/main/Panel/Banners.md#qu%C3%A9-informaci%C3%B3n-necesitamos-al-crear-un-nuevo-banner)<br>
-- [Panel Banner > Global Operations](https://github.com/ErikaGroovinAds/Welcome-Groover/blob/main/Panel/Banners.md#panel-banner--global-operations)<br>
-- [Todo sobre el Modelo de Negocio o Business Model](https://github.com/ErikaGroovinAds/Welcome-Groover/blob/main/Panel/Banners.md#todo-sobre-el-modelo-de-negocio-o-business-model)<br>
-
 
 ## Panel Banner > DCO
 
